@@ -1,0 +1,746 @@
+
+/* =====================================
+   CONFIGURAÇÕES GERAIS
+===================================== */
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --roxo: #4b078d;
+    --roxo-escuro: #26005e;
+    --roxo-medio: #7419b5;
+    --amarelo: #ffd400;
+    --branco: #fffdfb;
+    --texto: #32105e;
+}
+
+body {
+    min-height: 100vh;
+    font-family: "Inter", Arial, sans-serif;
+    background: #f5f1f8;
+    color: var(--texto);
+}
+
+button,
+input {
+    font: inherit;
+}
+
+/* =====================================
+   CABEÇALHO
+===================================== */
+
+.header {
+    width: 100%;
+    min-height: 90px;
+    padding: 15px clamp(25px, 7vw, 110px);
+    background: var(--branco);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    position: relative;
+    z-index: 5;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    text-decoration: none;
+}
+
+.senac-logo {
+    font-size: 38px;
+    font-weight: 800;
+    letter-spacing: -3px;
+    color: #064b91;
+    position: relative;
+}
+
+.senac-logo::before {
+    content: "";
+    position: absolute;
+    left: 30px;
+    top: -9px;
+    width: 37px;
+    height: 12px;
+    border-top: 7px solid #f6a000;
+    border-radius: 50%;
+    transform: rotate(-12deg);
+}
+
+.divider {
+    height: 42px;
+    width: 2px;
+    background: #172d67;
+}
+
+.garoto-logo {
+    font: bold italic 28px Georgia, serif;
+    color: #d91e25;
+    background: var(--amarelo);
+    padding: 7px 13px;
+    border-radius: 7px 15px;
+    transform: rotate(-4deg);
+}
+
+.back-link {
+    color: var(--roxo);
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: .2s;
+}
+
+.back-link span {
+    font-size: 19px;
+    margin-right: 5px;
+}
+
+.back-link:hover {
+    color: var(--roxo-medio);
+}
+
+/* =====================================
+   ÁREA PRINCIPAL
+===================================== */
+
+.main-container {
+    width: 100%;
+    min-height: calc(100vh - 150px);
+    padding: 65px clamp(30px, 8vw, 150px);
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(420px, 0.9fr);
+    align-items: center;
+    gap: clamp(40px, 7vw, 110px);
+
+    position: relative;
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            ellipse at 75% 30%,
+            #8526c5 0%,
+            transparent 38%
+        ),
+        linear-gradient(
+            112deg,
+            #26005e 0%,
+            #430080 54%,
+            #791db5 100%
+        );
+}
+
+.main-container::before {
+    content: "";
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    top: -170px;
+    left: -130px;
+    border-radius: 50%;
+    background: var(--amarelo);
+}
+
+.main-container::after {
+    content: "";
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    right: -150px;
+    top: 70px;
+    border: 2px solid var(--amarelo);
+    border-radius: 50%;
+    opacity: .8;
+}
+
+/* =====================================
+   TEXTO DE APRESENTAÇÃO
+===================================== */
+
+.intro,
+.form-area {
+    position: relative;
+    z-index: 2;
+}
+
+.intro {
+    max-width: 620px;
+    color: white;
+}
+
+.eyebrow {
+    display: block;
+    color: var(--amarelo);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+.intro h1 {
+    font-size: clamp(42px, 4.5vw, 65px);
+    line-height: 1.08;
+    letter-spacing: -2px;
+    font-weight: 800;
+}
+
+.intro h1 span {
+    color: var(--amarelo);
+}
+
+.yellow-line {
+    width: 105px;
+    height: 5px;
+    background: var(--amarelo);
+    border-radius: 5px;
+    margin: 25px 0 20px;
+}
+
+.intro p {
+    max-width: 490px;
+    font-size: 17px;
+    line-height: 1.65;
+    color: #fff;
+}
+
+/* =====================================
+   BENEFÍCIOS
+===================================== */
+
+.benefits {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 38px;
+}
+
+.benefit {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    max-width: 155px;
+    padding: 7px 12px 7px 0;
+
+    border-right: 1px solid #ffffff70;
+
+    color: white;
+    font-size: 12px;
+    line-height: 1.4;
+}
+
+.benefit:last-child {
+    border-right: none;
+}
+
+.benefit-icon {
+    color: var(--amarelo);
+    font-size: 23px;
+    font-weight: 700;
+}
+
+/* =====================================
+   CARTÃO DE CADASTRO
+===================================== */
+
+.form-area {
+    width: 100%;
+    max-width: 570px;
+    justify-self: end;
+}
+
+.register-card {
+    width: 100%;
+    background: var(--branco);
+
+    padding: 38px clamp(25px, 4vw, 45px);
+
+    border-radius: 25px;
+    box-shadow: 0 22px 55px #18003345;
+}
+
+.card-label {
+    color: #8b4bbb;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1.8px;
+}
+
+.register-card h2 {
+    color: var(--roxo-escuro);
+    font-size: clamp(30px, 3vw, 42px);
+    letter-spacing: -1.5px;
+    margin-top: 9px;
+}
+
+.subtitle {
+    color: #765b91;
+    font-size: 15px;
+    margin: 8px 0 25px;
+}
+
+/* =====================================
+   CAMPOS DO FORMULÁRIO
+===================================== */
+
+.input-group {
+    margin-bottom: 16px;
+}
+
+.input-group label {
+    display: block;
+    color: #50346b;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.input-group > input,
+.password-field {
+    width: 100%;
+    min-height: 51px;
+
+    border: 1.5px solid #b8a4c9;
+    border-radius: 12px;
+
+    background: #fff;
+    transition: .2s;
+}
+
+.input-group > input {
+    padding: 0 16px;
+    outline: none;
+    color: var(--texto);
+    font-size: 14px;
+}
+
+.input-group input::placeholder {
+    color: #a18eaf;
+}
+
+.input-group > input:focus,
+.password-field:focus-within {
+    border-color: var(--roxo);
+    box-shadow: 0 0 0 3px #4b078d12;
+}
+
+/* SENHA */
+
+.password-field {
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+}
+
+.password-field input {
+    flex: 1;
+    min-width: 0;
+    height: 49px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--texto);
+    font-size: 14px;
+}
+
+.show-password {
+    border: none;
+    background: transparent;
+    color: var(--roxo);
+    font-size: 20px;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.show-password:hover {
+    color: var(--roxo-medio);
+}
+
+.helper-text {
+    display: block;
+    margin-top: 6px;
+    color: #89749a;
+    font-size: 11px;
+}
+
+/* =====================================
+   TERMOS DE USO
+===================================== */
+
+.terms {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin: 21px 0 15px;
+
+    color: #563c6c;
+    font-size: 12px;
+    line-height: 1.6;
+    cursor: pointer;
+}
+
+.terms input {
+    position: absolute;
+    opacity: 0;
+}
+
+.custom-check {
+    flex-shrink: 0;
+    width: 19px;
+    height: 19px;
+    border: 2px solid var(--roxo);
+    border-radius: 4px;
+    position: relative;
+    margin-top: 1px;
+}
+
+.terms input:checked + .custom-check {
+    background: var(--roxo);
+}
+
+.terms input:checked + .custom-check::after {
+    content: "✓";
+    position: absolute;
+    color: white;
+    font-size: 13px;
+    font-weight: 800;
+    left: 3px;
+    top: -1px;
+}
+
+.terms input:focus-visible + .custom-check {
+    outline: 3px solid #ffd400;
+    outline-offset: 3px;
+}
+
+.terms a {
+    color: var(--roxo);
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.terms a:hover {
+    text-decoration: underline;
+}
+
+/* =====================================
+   MENSAGENS
+===================================== */
+
+.message {
+    min-height: 18px;
+    margin: 8px 0;
+    font-size: 12px;
+    font-weight: 600;
+    color: #b32626;
+}
+
+.message.success {
+    color: #287345;
+}
+
+/* =====================================
+   BOTÃO DE CADASTRO
+===================================== */
+
+.submit-button {
+    width: 230px;
+    min-height: 56px;
+
+    margin: 17px auto 22px;
+
+    border: none;
+    border-radius: 14px;
+
+    background: var(--amarelo);
+    color: #32006b;
+
+    font-size: 17px;
+    font-weight: 800;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    cursor: pointer;
+
+    box-shadow: 0 6px 15px #ffd40040;
+    transition: all .3s ease;
+}
+
+.submit-button:hover {
+    background: #f5c900;
+    transform: translateY(-3px);
+    box-shadow: 0 9px 20px #ffd40055;
+}
+
+.submit-button span {
+    font-size: 23px;
+    transition: transform .3s ease;
+}
+
+.submit-button:hover span {
+    transform: translateX(5px);
+}
+
+.submit-button:focus-visible {
+    outline: 3px solid var(--roxo);
+    outline-offset: 4px;
+}
+
+/* =====================================
+   LINK PARA LOGIN
+===================================== */
+
+.login-text {
+    text-align: center;
+    color: #563c6c;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.login-text a {
+    color: var(--roxo);
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.login-text a:hover {
+    text-decoration: underline;
+}
+
+/* =====================================
+   RODAPÉ
+===================================== */
+
+.footer {
+    width: 100%;
+    min-height: 60px;
+    padding: 15px clamp(25px, 7vw, 110px);
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+
+    background: var(--branco);
+    color: #745c8b;
+    font-size: 12px;
+}
+
+/* =====================================
+   NOTEBOOKS E TELAS MÉDIAS
+===================================== */
+
+@media (max-width: 1100px) {
+
+    .main-container {
+        padding: 50px 35px;
+        gap: 35px;
+        grid-template-columns: minmax(0, 1fr) minmax(360px, 0.95fr);
+    }
+
+    .intro h1 {
+        font-size: 45px;
+    }
+
+    .register-card {
+        padding: 30px;
+    }
+
+}
+
+/* =====================================
+   TABLETS
+===================================== */
+
+@media (max-width: 800px) {
+
+    .header {
+        min-height: 80px;
+        padding: 14px 25px;
+    }
+
+    .main-container {
+        grid-template-columns: 1fr;
+        padding: 55px 35px;
+        gap: 40px;
+    }
+
+    .intro {
+        max-width: 600px;
+    }
+
+    .intro h1 {
+        font-size: 48px;
+    }
+
+    .form-area {
+        max-width: 600px;
+        justify-self: center;
+    }
+
+    .register-card {
+        padding: 35px;
+    }
+
+}
+
+/* =====================================
+   CELULARES
+===================================== */
+
+@media (max-width: 550px) {
+
+    .header {
+        min-height: 75px;
+        padding: 12px 18px;
+    }
+
+    .brand {
+        gap: 12px;
+    }
+
+    .senac-logo {
+        font-size: 30px;
+    }
+
+    .divider {
+        height: 34px;
+    }
+
+    .garoto-logo {
+        font-size: 21px;
+        padding: 6px 10px;
+    }
+
+    .back-link {
+        font-size: 12px;
+    }
+
+    .main-container {
+        padding: 45px 18px;
+        gap: 32px;
+    }
+
+    .intro h1 {
+        font-size: clamp(36px, 10vw, 46px);
+    }
+
+    .intro p {
+        font-size: 14px;
+    }
+
+    .eyebrow {
+        font-size: 9px;
+    }
+
+    .benefits {
+        gap: 8px;
+        margin-top: 25px;
+    }
+
+    .benefit {
+        max-width: 115px;
+        font-size: 10px;
+        gap: 5px;
+        padding-right: 7px;
+    }
+
+    .benefit-icon {
+        font-size: 19px;
+    }
+
+    .register-card {
+        padding: 27px 20px;
+        border-radius: 20px;
+    }
+
+    .register-card h2 {
+        font-size: 31px;
+    }
+
+    .subtitle {
+        font-size: 13px;
+    }
+
+    .input-group > input,
+    .password-field {
+        min-height: 49px;
+    }
+
+    .password-field input {
+        height: 47px;
+    }
+
+    .input-group label {
+        font-size: 12px;
+    }
+
+    .terms {
+        font-size: 11px;
+    }
+
+    .submit-button {
+        width: 100%;
+        max-width: 230px;
+    }
+
+    .footer {
+        padding: 17px;
+        flex-direction: column;
+        text-align: center;
+        font-size: 11px;
+    }
+
+}
+
+/* =====================================
+   CELULARES PEQUENOS
+===================================== */
+
+@media (max-width: 360px) {
+
+    .header {
+        padding: 12px;
+    }
+
+    .brand {
+        gap: 8px;
+    }
+
+    .senac-logo {
+        font-size: 26px;
+    }
+
+    .garoto-logo {
+        font-size: 18px;
+    }
+
+    .back-link {
+        font-size: 11px;
+    }
+
+    .main-container {
+        padding: 35px 13px;
+    }
+
+    .register-card {
+        padding: 23px 15px;
+    }
+
+    .intro h1 {
+        font-size: 35px;
+    }
+
+}

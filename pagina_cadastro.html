@@ -1,0 +1,355 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Cadastro do programa de capacitação Senac-ES e Chocolates Garoto.">
+
+    <title>Senac + Garoto | Criar conta</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="CSS/pagina_cadastro.css">
+
+    <script src="js/pagina_cadastro.js" defer></script>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+
+    <header class="header">
+
+        <a href="pagina_inicial.html" class="brand" aria-label="Senac e Garoto">
+
+            <span class="senac-logo">Senac</span>
+
+            <span class="divider"></span>
+
+            <span class="garoto-logo">Garoto</span>
+
+        </a>
+
+        <a href="pagina_login.html" class="back-link">
+            <span>←</span> Voltar ao login
+        </a>
+
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+
+    <main class="main-container">
+
+        <section class="intro">
+
+            <span class="eyebrow">
+                SENAC-ES + CHOCOLATES GAROTO
+            </span>
+
+            <h1>
+                Sua jornada<br>
+                começa <span>aqui!</span>
+            </h1>
+
+            <div class="yellow-line"></div>
+
+            <p>
+                Crie sua conta e tenha acesso às oportunidades de
+                capacitação profissional. Aprenda, desenvolva
+                novas habilidades e construa seu futuro.
+            </p>
+
+            <div class="benefits">
+
+                <div class="benefit">
+                    <span class="benefit-icon">✧</span>
+                    <span>Novos conhecimentos</span>
+                </div>
+
+                <div class="benefit">
+                    <span class="benefit-icon">♙</span>
+                    <span>Capacitação profissional</span>
+                </div>
+
+                <div class="benefit">
+                    <span class="benefit-icon">↗</span>
+                    <span>Novas oportunidades</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- FORMULÁRIO DE CADASTRO -->
+
+        <section class="form-area">
+
+            <div class="register-card">
+
+                <span class="card-label">
+                    ÁREA DO ALUNO
+                </span>
+
+                <h2>Crie sua conta</h2>
+
+                <p class="subtitle">
+                    Preencha seus dados para começar
+                </p>
+
+                <form id="registerForm" novalidate>
+
+                    <!-- NOME -->
+
+                    <div class="input-group">
+
+                        <label for="name">
+                            Nome completo
+                        </label>
+
+                        <input
+                            type="text"
+                            id="name"
+                            name="name"
+                            placeholder="Digite seu nome completo"
+                            autocomplete="name"
+                            required
+                        >
+
+                    </div>
+
+                    <!-- E-MAIL -->
+
+                    <div class="input-group">
+
+                        <label for="email">
+                            E-mail
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="Digite seu e-mail"
+                            autocomplete="email"
+                            required
+                        >
+
+                    </div>
+
+                    <!-- CPF -->
+
+                    <div class="input-group">
+
+                        <label for="cpf">
+                            CPF
+                        </label>
+
+                        <input
+                            type="text"
+                            id="cpf"
+                            name="cpf"
+                            placeholder="000.000.000-00"
+                            inputmode="numeric"
+                            maxlength="14"
+                            required
+                        >
+
+
+                        <!-- TELEFONE -->
+
+<div class="input-group">
+
+    <label for="telefone">
+        Telefone
+    </label>
+
+    <input
+        type="tel"
+        id="telefone"
+        name="telefone"
+        placeholder="(00) 00000-0000"
+        autocomplete="tel"
+        inputmode="tel"
+        required
+    >
+
+</div>
+
+<!-- SETOR -->
+
+<div class="input-group">
+
+    <label for="setor">
+        Setor
+    </label>
+
+    <input
+        type="text"
+        id="setor"
+        name="setor"
+        placeholder="Digite seu setor"
+        required
+    >
+
+</div>
+
+<!-- FUNÇÃO -->
+
+<div class="input-group">
+
+    <label for="funcao">
+        Função
+    </label>
+
+    <input
+        type="text"
+        id="funcao"
+        name="funcao"
+        placeholder="Digite sua função"
+        required
+    >
+
+</div>
+
+                    </div>
+
+                    <!-- SENHA -->
+
+                    <div class="input-group">
+
+                        <label for="password">
+                            Senha
+                        </label>
+
+                        <div class="password-field">
+
+                            <input
+                                type="password"
+                                id="password"
+                                name="password"
+                                placeholder="Crie uma senha"
+                                autocomplete="new-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="show-password"
+                                data-target="password"
+                                aria-label="Mostrar senha"
+                                aria-pressed="false"
+                            >
+                                ◉
+                            </button>
+
+                        </div>
+
+                        <small class="helper-text">
+                            Utilize pelo menos 8 caracteres.
+                        </small>
+
+                    </div>
+
+                    <!-- CONFIRMAR SENHA -->
+
+                    <div class="input-group">
+
+                        <label for="confirmPassword">
+                            Confirmar senha
+                        </label>
+
+                        <div class="password-field">
+
+                            <input
+                                type="password"
+                                id="confirmPassword"
+                                name="confirmPassword"
+                                placeholder="Digite sua senha novamente"
+                                autocomplete="new-password"
+                                required
+                            >
+
+                            <button
+                                type="button"
+                                class="show-password"
+                                data-target="confirmPassword"
+                                aria-label="Mostrar confirmação de senha"
+                                aria-pressed="false"
+                            >
+                                ◉
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- TERMOS -->
+
+                    <label class="terms">
+
+                        <input
+                            type="checkbox"
+                            id="terms"
+                            required
+                        >
+
+                        <span class="custom-check"></span>
+
+                        <span>
+                            Li e aceito os
+                            <a href="#termos">termos de uso</a>
+                            e a política de privacidade.
+                        </span>
+
+                    </label>
+
+                    <!-- MENSAGEM -->
+
+                    <p
+                        class="message"
+                        id="message"
+                        role="status"
+                        aria-live="polite"
+                    ></p>
+
+                    <!-- BOTÃO -->
+
+                    <button type="submit" class="submit-button">
+                        Criar minha conta
+                        <span>→</span>
+                    </button>
+
+                </form>
+
+                <p class="login-text">
+                    Já possui uma conta?
+                    <a href="pagina_login.html">Fazer login</a>
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- RODAPÉ -->
+
+    <footer class="footer">
+
+        <span>Senac-ES + Chocolates Garoto</span>
+
+        <span>
+            Aprender, evoluir e construir novas possibilidades.
+        </span>
+
+    </footer>
+
+</body>
+
+</html>

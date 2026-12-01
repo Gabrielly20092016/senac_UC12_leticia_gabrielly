@@ -1,0 +1,478 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Painel do participante do programa de capacitação Senac e Garoto.">
+
+    <title>Meu Perfil | Senac + Garoto</title>
+
+    <link rel="stylesheet" href="CSS/perfil.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="painel">
+
+        <!-- MENU LATERAL -->
+
+        <aside class="sidebar" id="sidebar">
+
+            <div class="sidebar-logo">
+                <img src="img/logotipo_senac_garoto.png" alt="Senac e Garoto">
+            </div>
+
+            <nav class="menu">
+
+                <a href="perfil.html" class="menu-link ativo">
+                    <i class="fa-solid fa-house"></i>
+                    <span>Início</span>
+                </a>
+
+                <a href="cursos_disponiveis.html" class="menu-link">
+                    <i class="fa-solid fa-book-open"></i>
+                    <span>Meus cursos</span>
+                </a>
+
+                <a href="perfil.html" class="menu-link">
+                    <i class="fa-solid fa-user"></i>
+                    <span>Perfil</span>
+                </a>
+
+                <a href="pagina_duvidas.html" class="menu-link">
+                    <i class="fa-regular fa-circle-question"></i>
+                    <span>Duvidas</span>
+                </a>
+
+                <a href="pagina_inicial.html" class="menu-link" id="sair">
+                    <i class="fa-solid fa-arrow-right-from-bracket"></i>
+                    <span>Sair</span>
+                </a>
+
+            </nav>
+
+            <div class="sidebar-footer">
+                <span>Uma parceria que transforma</span>
+                <strong>Senac <span>+</span> Garoto</strong>
+            </div>
+
+        </aside>
+
+
+        <!-- CONTEÚDO -->
+
+        <main class="conteudo">
+
+            <!-- CABEÇALHO MOBILE -->
+
+            <header class="topbar">
+
+                <button class="menu-mobile" id="menuMobile" aria-label="Abrir menu" aria-expanded="false">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <img src="img/logotipo_senac_garoto.png" alt="Senac e Garoto">
+
+                <span class="topbar-titulo">Meu perfil</span>
+
+            </header>
+
+
+            <!-- BANNER DE BOAS-VINDAS -->
+
+            <section class="boas-vindas">
+
+                <div class="boas-texto">
+
+                    <span class="identificacao">
+                        <i class="fa-solid fa-star"></i>
+                        ÁREA DO PARTICIPANTE
+                    </span>
+
+                    <h1>Olá, <span id="nomeSaudacao">participante!</span></h1>
+
+                    <p>
+                        Aqui você pode acompanhar seu desenvolvimento,
+                        visualizar suas informações e continuar sua jornada
+                        de aprendizado.
+                    </p>
+
+                    <div class="informacoes-rapidas">
+
+                        <span>
+                            <i class="fa-solid fa-building"></i>
+                            Programa de capacitação Senac + Garoto
+                        </span>
+
+                        <span>
+                            <i class="fa-solid fa-graduation-cap"></i>
+                            Aprendizado e desenvolvimento profissional
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="boas-ilustracao">
+
+                    <div class="circulo-decorativo"></div>
+
+                    <div class="mensagem-decorativa">
+                        <i class="fa-solid fa-bullseye"></i>
+
+                        <div>
+                            <strong>Juntos pelo seu futuro!</strong>
+                            <span>Conhecimento que abre novas oportunidades.</span>
+                        </div>
+                    </div>
+
+                    <div class="estrela estrela-1">✦</div>
+                    <div class="estrela estrela-2">✧</div>
+
+                </div>
+
+            </section>
+
+
+            <!-- CONTEÚDO DO PAINEL -->
+
+            <section class="painel-grid">
+
+                <!-- DADOS PESSOAIS -->
+
+                <article class="card dados-card" id="dados">
+
+                    <div class="card-cabecalho">
+
+                        <div class="titulo-card">
+                            <span class="icone-titulo">
+                                <i class="fa-solid fa-user"></i>
+                            </span>
+
+                            <div>
+                                <h2>Dados pessoais</h2>
+                                <p>Suas informações cadastradas</p>
+                            </div>
+                        </div>
+
+                        <button class="botao-editar" id="editarPerfil">
+                            <i class="fa-solid fa-pen"></i>
+                            Editar
+                        </button>
+
+                    </div>
+
+
+                    <div class="dados-lista">
+
+                        <div class="dado">
+                            <i class="fa-solid fa-user"></i>
+                            <div>
+                                <small>Nome completo</small>
+                                <strong id="nomeDado">Não informado</strong>
+                            </div>
+                        </div>
+
+                        <div class="dado">
+                            <i class="fa-regular fa-envelope"></i>
+                            <div>
+                                <small>E-mail</small>
+                                <strong id="emailDado">Não informado</strong>
+                            </div>
+                        </div>
+
+                        <div class="dado">
+                            <i class="fa-solid fa-phone"></i>
+                            <div>
+                                <small>Telefone</small>
+                                <strong id="telefoneDado">Não informado</strong>
+                            </div>
+                        </div>
+
+                        <div class="dado">
+                            <i class="fa-regular fa-calendar"></i>
+                            <div>
+                                <small>Data de nascimento</small>
+                                <strong id="nascimentoDado">Não informado</strong>
+                            </div>
+                        </div>
+
+                        <div class="dado">
+                            <i class="fa-solid fa-building"></i>
+                            <div>
+                                <small>Setor</small>
+                                <strong id="setorDado">Não informado</strong>
+                            </div>
+                        </div>
+
+                        <div class="dado">
+                            <i class="fa-solid fa-briefcase"></i>
+                            <div>
+                                <small>Função</small>
+                                <strong id="funcaoDado">Não informado</strong>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- CONFIGURAÇÕES -->
+
+                <article class="card configuracoes-card">
+
+                    <div class="card-cabecalho">
+
+                        <div class="titulo-card">
+                            <span class="icone-titulo">
+                                <i class="fa-solid fa-gear"></i>
+                            </span>
+
+                            <div>
+                                <h2>Configurações</h2>
+                                <p>Gerencie sua conta</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="configuracoes-lista">
+
+                        <button class="config-item" id="alterarFoto">
+                            <i class="fa-regular fa-image"></i>
+                            <span>Alterar foto do perfil</span>
+                            <i class="fa-solid fa-chevron-right seta"></i>
+                        </button>
+
+                        <button class="config-item" id="atualizarDados">
+                            <i class="fa-solid fa-user-pen"></i>
+                            <span>Atualizar dados pessoais</span>
+                            <i class="fa-solid fa-chevron-right seta"></i>
+                        </button>
+
+                        <button class="config-item" id="alterarSenha">
+                            <i class="fa-solid fa-lock"></i>
+                            <span>Alterar senha</span>
+                            <i class="fa-solid fa-chevron-right seta"></i>
+                        </button>
+
+                        <button class="config-item" id="notificacoes">
+                            <i class="fa-regular fa-bell"></i>
+                            <span>Preferências de notificação</span>
+                            <i class="fa-solid fa-chevron-right seta"></i>
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+                <!-- PROGRESSO -->
+
+                <article class="card progresso-card">
+
+                    <div class="card-cabecalho">
+
+                        <div class="titulo-card">
+                            <span class="icone-titulo">
+                                <i class="fa-solid fa-chart-column"></i>
+                            </span>
+
+                            <div>
+                                <h2>Meu progresso</h2>
+                                <p>Acompanhe sua evolução</p>
+                            </div>
+                        </div>
+
+                        <a href="cursos_disponiveis.html" class="ver-todos">
+                            Ver cursos
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+
+                    <div class="progresso-lista">
+
+                        <div class="progresso-item">
+                            <i class="fa-solid fa-book-open"></i>
+                            <small>Cursos em andamento</small>
+                            <strong id="cursosAndamento">0</strong>
+                        </div>
+
+                        <div class="progresso-item">
+                            <i class="fa-solid fa-circle-check"></i>
+                            <small>Cursos concluídos</small>
+                            <strong id="cursosConcluidos">0</strong>
+                        </div>
+
+                        <div class="progresso-item">
+                            <i class="fa-solid fa-award"></i>
+                            <small>Certificados</small>
+                            <strong id="certificados">0</strong>
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- JORNADA -->
+
+                <article class="card jornada-card">
+
+                    <div class="jornada-icone">
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+
+                    <div class="jornada-texto">
+                        <h2>Sua jornada continua!</h2>
+
+                        <p>
+                            Cada novo conhecimento é uma oportunidade
+                            de crescer. Continue aprendendo e construindo
+                            seu futuro profissional.
+                        </p>
+                    </div>
+
+                    <a href="cursos_disponiveis.html" class="jornada-botao">
+                        Explorar cursos
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                    <div class="jornada-decoracao">
+                        <i class="fa-solid fa-seedling"></i>
+                    </div>
+
+                </article>
+
+            </section>
+
+
+            <!-- RODAPÉ -->
+
+            <footer class="rodape">
+
+                <p>
+                    <strong>Senac + Garoto</strong>
+                    | Uma parceria pelo desenvolvimento profissional.
+                </p>
+
+                <span>© 2026 - Todos os direitos reservados.</span>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+
+    <!-- MODAL DE EDIÇÃO DO PERFIL -->
+
+    <div class="modal" id="modalPerfil">
+
+        <div class="modal-conteudo">
+
+            <div class="modal-cabecalho">
+
+                <div>
+                    <span>MINHA CONTA</span>
+                    <h2>Editar informações</h2>
+                </div>
+
+                <button class="fechar-modal" data-fechar aria-label="Fechar">
+                    &times;
+                </button>
+
+            </div>
+
+
+            <form id="formPerfil">
+
+                <label for="nome">Nome completo</label>
+                <input type="text" id="nome" placeholder="Digite seu nome" required>
+
+                <label for="email">E-mail</label>
+                <input type="email" id="email" placeholder="Digite seu e-mail" required>
+
+                <label for="telefone">Telefone</label>
+                <input type="tel" id="telefone" placeholder="(00) 00000-0000">
+
+                <label for="nascimento">Data de nascimento</label>
+                <input type="date" id="nascimento">
+
+                <label for="setor">Setor</label>
+                <input type="text" id="setor" placeholder="Seu setor">
+
+                <label for="funcao">Função</label>
+                <input type="text" id="funcao" placeholder="Sua função">
+
+                <div class="modal-botoes">
+
+                    <button type="button" class="cancelar" data-fechar>
+                        Cancelar
+                    </button>
+
+                    <button type="submit" class="salvar">
+                        Salvar alterações
+                    </button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- MODAL DE FOTO -->
+
+    <input type="file" id="fotoArquivo" accept="image/*" hidden>
+
+
+    <!-- MODAL DE AVISOS -->
+
+    <div class="modal" id="modalAviso">
+
+        <div class="modal-conteudo aviso-conteudo">
+
+            <button class="fechar-modal" data-fechar aria-label="Fechar">
+                &times;
+            </button>
+
+            <div class="aviso-icone">
+                <i class="fa-solid fa-circle-info"></i>
+            </div>
+
+            <h2 id="avisoTitulo">Informação</h2>
+
+            <p id="avisoTexto"></p>
+
+            <button class="salvar" data-fechar>
+                Entendi
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="js/perfil.js"></script>
+
+</body>
+</html>

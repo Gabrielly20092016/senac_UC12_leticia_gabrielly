@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Programa de capacitação profissional Senac-ES e Chocolates Garoto.">
+
+    <title>Senac + Garoto | Acesse sua conta</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="CSS/pagina_login.css">
+
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js" defer></script>
+    <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js" defer></script>
+    <script src="js/pagina_login.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+
+        <a class="brand" href="pagina_inicial.html" aria-label="Senac e Garoto">
+            <span class="senac-logo">Senac</span>
+            <span class="divider"></span>
+            <span class="garoto-logo">Garoto</span>
+        </a>
+
+        <button class="menu-toggle" type="button" aria-label="Abrir menu" aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <nav class="navigation" aria-label="Navegação principal">
+            <a class="active" href="pagina_inicial.html">Início</a>
+            <a href="pagina_saiba_mais.html">Sobre a parceria</a>
+            <a href="pagina_duvidas.html">Dúvidas</a>
+            <a href="pagina_contatos.html">Contato</a>
+        </nav>
+
+    </header>
+
+    <main class="hero">
+
+        <div class="decoration circle" aria-hidden="true"></div>
+
+        <section class="intro">
+
+            <span class="eyebrow">SENAC-ES + CHOCOLATES GAROTO</span>
+
+            <h1>
+                Juntos pelo<br>
+                desenvolvimento<br>
+                <span>de quem faz a<br>nossa história</span>
+            </h1>
+
+            <div class="yellow-line"></div>
+
+            <p>
+                O programa de capacitação profissional para os funcionários da
+                <strong>Chocolates Garoto</strong>, em parceria com o Senac-ES.
+            </p>
+
+            <div class="features">
+                <span>✧ Capacitação profissional</span>
+                <span>♙ Novos conhecimentos</span>
+                <span>↗ Preparação para o futuro</span>
+            </div>
+
+        </section>
+
+        <section class="login-area" aria-labelledby="login-title">
+
+            <div class="login-card">
+
+                <span class="card-label">ÁREA DO ALUNO</span>
+
+                <h2 id="login-title">Acesse sua conta</h2>
+
+                <p class="subtitle">Faça login para continuar</p>
+
+                <form id="loginForm" novalidate>
+
+                    <label class="field">
+
+                        <span class="field-icon" aria-hidden="true">✉</span>
+
+                        <span class="field-text">
+                            <b>E-mail</b>
+
+                            <input
+                                id="email"
+                                name="email"
+                                type="email"
+                                placeholder="Digite seu e-mail"
+                                autocomplete="username"
+                                required
+                            >
+                        </span>
+
+                    </label>
+
+                    <label class="field">
+
+                        <span class="field-icon" aria-hidden="true">◎</span>
+
+                        <span class="field-text">
+                            <b>Senha</b>
+
+                            <input
+                                id="password"
+                                name="password"
+                                type="password"
+                                placeholder="Digite sua senha"
+                                autocomplete="current-password"
+                                required
+                            >
+                        </span>
+
+                        <button
+                            class="toggle-password"
+                            type="button"
+                            aria-label="Mostrar senha"
+                            aria-pressed="false"
+                        >◉</button>
+
+                    </label>
+
+                    <div class="options">
+
+                        <label class="remember">
+                            <input type="checkbox" id="remember">
+                            <span class="checkmark"></span>
+                            Lembra-me
+                        </label>
+
+                        <a href="pagina_esqueceu_senha.html" id="forgotPassword">
+                            Esqueceu a senha?
+                        </a>
+
+                    </div>
+
+                    <p class="message" id="message" role="status" aria-live="polite"></p>
+
+                    <button class="submit-button" type="submit">
+                        Entrar <span aria-hidden="true">→</span>
+                    </button>
+
+                </form>
+
+                <div class="login-divider">
+                    <span>OU</span>
+                </div>
+
+                <button type="button" class="google-button" id="googleLogin">
+                    <span class="google-icon" aria-hidden="true">G</span>
+                    Entrar com Google
+                </button>
+
+                <p class="register">
+                    Não tem conta?
+                    <a href="pagina_cadastro.html" id="registerLink">Cadastre-se</a>
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <span>Senac-ES + Chocolates Garoto</span>
+        <span>Aprender, evoluir e construir novas possibilidades.</span>
+    </footer>
+
+</body>
+</html>
