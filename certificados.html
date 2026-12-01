@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Consulte seus certificados de conclusão.">
+    <title>Certificados | Senac + Garoto</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+
+<body class="cert-page">
+
+    <header class="cert-header">
+        <a href="inicio.html" class="cert-brand">
+            <span class="cert-senac">Senac</span>
+            <span class="cert-divider"></span>
+            <span class="cert-garoto">Garoto</span>
+        </a>
+
+        <button class="cert-menu" aria-label="Abrir menu">☰</button>
+    </header>
+
+    <main class="cert-main">
+
+        <a href="inicio.html" class="cert-back">←</a>
+
+        <section class="cert-heading">
+            <span class="cert-kicker">SUA CONQUISTA</span>
+            <h1>Certificados</h1>
+            <p>Confira os cursos que você concluiu e seus certificados.</p>
+        </section>
+
+        <!-- RESUMO -->
+        <section class="cert-summary">
+            <div class="summary-icon">▣</div>
+
+            <div>
+                <strong id="totalCertificates">0</strong>
+                <span>Certificados conquistados</span>
+            </div>
+        </section>
+
+        <!-- LISTA DINÂMICA -->
+        <section class="cert-list" id="certificateList">
+
+            <!-- Os certificados serão adicionados pelo JavaScript -->
+
+        </section>
+
+        <!-- MENSAGEM QUANDO NÃO EXISTIR CERTIFICADO -->
+        <section class="cert-empty" id="emptyCertificates">
+
+            <div class="empty-icon">▤</div>
+
+            <h2>Nenhum certificado ainda</h2>
+
+            <p>
+                Você ainda não concluiu nenhum curso.
+                Continue estudando e seus certificados aparecerão aqui
+                quando conquistar sua aprovação!
+            </p>
+
+            <a href="cursos_disponiveis.html" class="cert-start">
+                Explorar cursos →
+            </a>
+
+        </section>
+
+    </main>
+
+    <!-- MENU INFERIOR -->
+    <nav class="bottom-nav">
+
+        <a href="inicio.html" class="nav-item">
+            <span class="nav-icon">⌂</span>
+            <small>Início</small>
+        </a>
+
+        <a href="cursos_disponiveis.html" class="nav-item">
+            <span class="nav-icon">▤</span>
+            <small>Cursos</small>
+        </a>
+
+        <a href="certificados.html" class="nav-item active">
+            <span class="nav-icon">▣</span>
+            <small>Certificados</small>
+        </a>
+
+        <a href="perfil.html" class="nav-item">
+            <span class="nav-icon">♙</span>
+            <small>Perfil</small>
+        </a>
+
+        <a href="mais.html" class="nav-item">
+            <span class="nav-icon">•••</span>
+            <small>Mais</small>
+        </a>
+
+    </nav>
+
+</body>
+</html>
